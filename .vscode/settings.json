@@ -1,0 +1,12 @@
+{
+    "chatgpt.lang": "pl",
+    "chatgpt.gpt3.model": "gpt-4",
+    "chatgpt.response.showNotification": true,
+    "chatgpt.telemetry.disable": true,
+    "chatgpt-ai.apiKey": "",
+    "chatgpt-ai.proxyUrl": "https://gpt.pawan.krd/backend-api/conversation",
+    "chatgpt-ai.timeoutLength": 10,
+    "openaiTranslate.languages": [
+        "zh-CN"
+    ]
+}
